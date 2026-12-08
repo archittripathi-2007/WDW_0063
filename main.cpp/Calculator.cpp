@@ -24,7 +24,7 @@ int main() {
             break;
         case '/':
             if (b==0){
-                cout<<"Division by zero is not allowed.";
+                cout<<"Cannot divide by zero.";
                 break;
             }
             else{
