@@ -1,0 +1,59 @@
+<html>
+    <head>
+        <title>
+            Hotel Room Booking Form
+        </title>
+    </head>
+    <body>
+        <h1 align ="center">Hotel Room Booking Form</h1>
+        <hr><br>
+        <form action="#" align="center">
+            <label for="Full Name">Full Name :</label>
+            <input type="text" name="Full Name" id="Full Name">
+            <br><br>
+
+            <label for="E-Mail">E-Mail :</label>
+            <input type="email" name="E-Mail" id="E-Mail">
+            <br><br>
+
+            <label for="Phone Number">Phone Number :</label>
+            <input type="tel" name="Phone Number" id="Phone Number">
+            <br><br>
+
+            <label for="Check-in Date">Check-in Date :</label>
+            <input type="date" name="Check-in Date" id="Check-in Date">
+            <br><br>
+
+            <label for="Check-out Date">Check-out Date :</label>
+            <input type="date" name="Check-out Date" id="Check-out Date">
+            <br><br>
+
+            <label for="Room Type">Room Type :</label>
+            <select name="Room Type" id="Room Type">
+                <option value="Single">Single</option>
+                <option value="Double">Double</option>
+                <option value="Luxury">Luxury</option>
+                <option value="Suite">Suite</option>
+            </select>
+            <br><br>
+
+            <label for="Number of Guests">Number of Guests :</label>
+            <input type="number" name="Number of Guests" id="Number of Guests">
+            <br><br>
+
+            <label for="Special Requests">Special Requests :</label>
+            <br>
+            <textarea name="Special Requests" id="Special Requests" rows="4" cols="40"></textarea>
+            <br><br>
+
+            <button type="submit">Book Now</button>
+            <button type="reset">Reset Now</button>
+
+        </form>
+        
+        <hr><br>
+        <footer align="center">
+            &copy; 2026 Hotel Room Booking Form.
+        </footer>
+    </body>
+</html>
