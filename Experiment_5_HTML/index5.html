@@ -14,14 +14,53 @@ Student Registration Form
             </div>
             <br>
             <div>
+                <label for="E-Mail">E-Mail :</label>
+                <input type="email" name="E-Mail" placeholder="Enter valid E-Mail address" id="E-Mail">
+            </div>
+            <br>
+            <div>
                 <label for="Password">Password :</label>
-                <input type="password" name="Password" placeholder="Enter your password" id="Password">
+                <input type="password" name="Password" placeholder="Enter password" id="Password">
             </div>
             <br>
             <div>
                 <label for="Gender">Gender :</label>
-                
+                <input type="radio" name="Gender" value="Male" id="Male">
+                <label for="Male">Male</label>
+                <input type="radio" name="Gender" value="Female" id="Female">
+                <label for="Female">Female</label>
+                <input type="radio" name="Gender" value="Other" id="Other">
+                <label for="Other">Other</label>
+            </div>
+            <br>
+            <div>
+                <label for="Course">Course :</label>
+                <select name="Course" id="Course">
+                    <option value="select">Select your course</option>
+                    <option value="btech">B-Tech</option>
+                    <option value="mtech">M-Tech</option>
+                    <option value="bca">BCA</option>
+                    <option value="mca">MCA</option>
+                    <option value="mba">MBA</option>
+                </select>
+            </div>
+            <br>
+            <div>
+               <label for="Contact No.">Contact No. :</label>
+                <input type="text" name="Contact No." placeholder="Enter phone number" id="Contact No.">
+            </div>
+            <br>
+            <div>
+                <label for="Address">Address :</label><br>
+                <textarea name="Address" placeholder="Enter your address" id="Address" rows="4" cols="40"></textarea>
+            </div>
+            <br>
+            <div>
+                <button type="submit">Register</button>
+                <button type="reset">Clear</button>
             </div>
         </form>
+        <hr>
+        <p align="center">&copy; 2025 Student Registration Portal</p>
     </body>
 </html>
