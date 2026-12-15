@@ -1,0 +1,107 @@
+/* Simple reset */
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+    font-family: Ariel, sans-serif;
+}
+
+/*Body layout*/
+body {
+    background-color: #f7f8fb;
+    color: #111;
+    padding: 20px;
+}
+
+/* Header */
+.site-header {
+    display: block;
+    background: #222;
+    color: #fff;
+    padding: 12px;
+    text-align: center;
+    margin-bottom: 10px;
+}
+
+/* Main container */
+.container {
+    max-width: 420px;
+    margin: 0 auto;
+    width: 100%;
+}
+
+/* Product card */
+.product-card {
+    background: #fff;
+    border: 1px solid #e0e4ef;
+    padding: 12px;
+    width: 100%;
+    height: auto;
+    border-radius: 6px;
+}
+
+/* Product Image */
+.product-image {
+    width: 100%;
+    height: 200px;
+    object-fit: cover;
+    display: block;
+    margin-bottom: 10px;
+    border: 1px solid #ddd;
+}
+
+/* Product Title */
+.product-title {
+    font-size: 18px;
+    margin-bottom: 6px;
+}
+
+/* Product Description */
+.product-desc{
+    font-size: 14px;
+    color: #444;
+    margin-bottom: 10px;
+    line-height: 1.5;
+}
+
+/* Price row */
+.price-row {
+    margin-bottom: 12px;
+}
+.price{
+    font-weight: 700;
+    color: #0b6b3a;
+    margin-right: 8px;
+    display: inline;
+}
+.old-price {
+    color: #888;
+    text-decoration: line-through;
+    display: inline;
+}
+
+/* Add to Cart Button */
+.add-cart {
+    display: block;
+    width: 100%;
+    padding: 10px;
+    background: #0066cc;
+    color: #fff;
+    border: none;
+    border-radius: 4px;
+    cursor: pointer;
+    font-size: 16px;
+}
+.add-cart:hover {
+    background: #004c99;
+}
+
+/* Responsive design */
+@media (max-width: 600px) {
+    body {
+        padding: 10px;
+    }
+    .product-image {
+        height: 180px;
+    }
+}
