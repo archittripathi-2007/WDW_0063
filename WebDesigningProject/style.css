@@ -1,0 +1,285 @@
+/* Basic Reset */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+body {
+    background-color: #e3e6e6;
+    color: #111111;
+}
+
+/* Header & Main Navbar */
+.navbar {
+    background-color: #131921;
+    color: white;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 12px 25px;
+    flex-wrap: wrap;
+    gap: 15px;
+}
+
+.logo h2 {
+    font-size: 24px;
+    letter-spacing: 0.5px;
+}
+
+.logo span {
+    color: #ff9900;
+}
+
+.location .small-text {
+    font-size: 12px;
+    color: #cccccc;
+}
+
+.location .bold-text {
+    font-size: 14px;
+    font-weight: bold;
+}
+
+/* Search Bar */
+.search-bar {
+    display: flex;
+    flex: 1;
+    max-width: 550px;
+}
+
+.search-bar input {
+    width: 100%;
+    padding: 9px 12px;
+    border: none;
+    border-radius: 4px 0 0 4px;
+    font-size: 14px;
+}
+
+.search-bar button {
+    background-color: #febd69;
+    border: none;
+    padding: 9px 18px;
+    font-weight: bold;
+    cursor: pointer;
+    border-radius: 0 4px 4px 0;
+}
+
+.search-bar button:hover {
+    background-color: #f3a847;
+}
+
+/* Navbar Links */
+.nav-links {
+    display: flex;
+    align-items: center;
+    gap: 20px;
+}
+
+.nav-links a {
+    color: white;
+    text-decoration: none;
+    font-size: 14px;
+    font-weight: bold;
+}
+
+.nav-links a:hover {
+    color: #febd69;
+}
+
+.cart-btn {
+    background-color: #232f3e;
+    padding: 7px 12px;
+    border-radius: 4px;
+}
+
+/* Sub Navigation Bar */
+.sub-nav {
+    background-color: #232f3e;
+    padding: 10px 25px;
+    display: flex;
+    gap: 22px;
+    flex-wrap: wrap;
+}
+
+.sub-nav a {
+    color: white;
+    text-decoration: none;
+    font-size: 14px;
+}
+
+.sub-nav a:hover {
+    text-decoration: underline;
+}
+
+/* Hero Banner */
+.hero {
+    background-color: #2c3e50;
+    color: white;
+    text-align: center;
+    padding: 60px 20px;
+}
+
+.hero h1 {
+    font-size: 36px;
+    margin-bottom: 10px;
+}
+
+.hero p {
+    font-size: 16px;
+    margin-bottom: 20px;
+    color: #e0e0e0;
+}
+
+.hero-btn {
+    display: inline-block;
+    background-color: #ff9900;
+    color: #111111;
+    padding: 10px 24px;
+    text-decoration: none;
+    font-weight: bold;
+    border-radius: 4px;
+}
+
+.hero-btn:hover {
+    background-color: #e68a00;
+}
+
+/* Products Section */
+.product-section {
+    max-width: 1200px;
+    margin: 30px auto;
+    padding: 0 20px;
+}
+
+.section-title {
+    font-size: 24px;
+    margin-bottom: 20px;
+}
+
+.product-container {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 20px;
+    justify-content: center;
+}
+
+.product-card {
+    background-color: white;
+    width: 265px;
+    padding: 15px;
+    border-radius: 6px;
+    box-shadow: 0 2px 5px rgba(0, 0, 0, 0.1);
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+}
+
+.product-card:hover {
+    transform: translateY(-4px);
+    transition: 0.2s;
+}
+
+.product-card img {
+    width: 100%;
+    height: 180px;
+    object-fit: cover;
+    border-radius: 4px;
+    margin-bottom: 12px;
+}
+
+.product-card h3 {
+    font-size: 16px;
+    margin-bottom: 6px;
+}
+
+.rating {
+    color: #ff9900;
+    font-size: 14px;
+    margin-bottom: 8px;
+}
+
+.price {
+    font-size: 18px;
+    font-weight: bold;
+    margin-bottom: 12px;
+}
+
+.old-price {
+    font-size: 13px;
+    color: #777777;
+    text-decoration: line-through;
+    font-weight: normal;
+    margin-left: 6px;
+}
+
+.buy-btn {
+    width: 100%;
+    padding: 9px;
+    background-color: #ffd814;
+    border: 1px solid #fcd200;
+    border-radius: 20px;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+.buy-btn:hover {
+    background-color: #f7ca00;
+}
+
+/* Footer */
+footer {
+    margin-top: 40px;
+    color: white;
+}
+
+.back-to-top {
+    background-color: #37475a;
+    text-align: center;
+    padding: 14px;
+}
+
+.back-to-top a {
+    color: white;
+    text-decoration: none;
+    font-size: 14px;
+}
+
+.footer-links {
+    background-color: #232f3e;
+    display: flex;
+    justify-content: space-around;
+    padding: 35px 20px;
+    flex-wrap: wrap;
+    gap: 20px;
+}
+
+.footer-column {
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+}
+
+.footer-column h4 {
+    margin-bottom: 6px;
+    font-size: 16px;
+}
+
+.footer-column a {
+    color: #dddddd;
+    text-decoration: none;
+    font-size: 14px;
+}
+
+.footer-column a:hover {
+    text-decoration: underline;
+}
+
+.footer-bottom {
+    background-color: #131921;
+    text-align: center;
+    padding: 15px;
+    font-size: 13px;
+    color: #cccccc;
+}
